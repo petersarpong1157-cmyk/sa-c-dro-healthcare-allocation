@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite it using this metadata."
+title: "SA-C-DRO: Suppression-Aware Conformal Distributionally Robust Spatial Optimization"
+authors:
+  - family-names: Sarpong
+    given-names: Peter
+    orcid: "https://orcid.org/0009-0000-0871-8285"
+version: 4.1.10
