@@ -28,4 +28,4 @@ Reported utilization is not unmet healthcare need. Allocation units are hypothet
 
 The MIT License applies to the author's original software and associated software documentation. Third-party data and derived materials remain subject to applicable source-specific terms; the MIT License does not supersede those terms. See `LICENSE` and `CITATION.cff`. Automated screening is limited to selected path, email and credential patterns and is not a privacy or legal certification.
 
-Version v4.1.10 identifies this research artifact; no earlier version history is asserted. A GitHub release tag and Zenodo DOI have not yet been registered.
+Version v4.1.10 identifies this research artifact; no earlier version history is asserted. The [v4.1.10 tagged release](https://github.com/petersarpong1157-cmyk/sa-c-dro-healthcare-allocation/releases/tag/v4.1.10) was archived on Zenodo on 2 December 2026: [DOI 10.5281/zenodo.24751631](https://doi.org/10.5281/zenodo.24751631). Cite the archived version for reproducible results. Subsequent citation-only updates on main do not alter the tagged archive.

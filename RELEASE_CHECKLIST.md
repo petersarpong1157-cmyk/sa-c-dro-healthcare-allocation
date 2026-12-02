@@ -6,7 +6,7 @@
 - [x] Preserve the original R implementations and aggregate analytical tables.
 - [x] Prepare frozen-artifact headline checker and file fingerprints.
 - [ ] Complete independent source-specific redistribution and disclosure review.
-- [ ] Verify the public repository tree and create the GitHub release tag v4.1.10.
-- [ ] Deposit the approved version in Zenodo and update citation metadata with the actual DOI.
+- [x] Verify the public repository tree and create the GitHub release tag v4.1.10.
+- [x] Archive v4.1.10 in Zenodo and update citation metadata: https://doi.org/10.5281/zenodo.24751631.
 
 The MIT License does not override source-data conditions. Full upstream replication is not established.

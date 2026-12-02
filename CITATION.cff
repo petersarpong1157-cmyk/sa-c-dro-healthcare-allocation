@@ -6,3 +6,8 @@ authors:
     given-names: Peter
     orcid: "https://orcid.org/0009-0000-0871-8285"
 version: 4.1.10
+doi: 10.5281/zenodo.24751631
+url: "https://doi.org/10.5281/zenodo.24751631"
+repository-code: "https://github.com/petersarpong1157-cmyk/sa-c-dro-healthcare-allocation"
+date-released: 2026-12-02
+license: MIT
