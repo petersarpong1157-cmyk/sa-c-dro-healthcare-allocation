@@ -1,0 +1,9 @@
+.env
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.parquet
+*.rds
+*.RDS

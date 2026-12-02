@@ -1,0 +1,19 @@
+metric,calculated,reported,decimal_places,status
+Population CQR containment (%),90.6550618415025,90.66,2,PASS
+Interval score reduction vs RF (%),32.63576229809061,32.64,2,PASS
+Principal test cohort,4366.0,4366,0,PASS
+DET_07 worst quota (%),76.7173500486541,76.72,2,PASS
+DRO_01_R050 worst quota (%),86.7877029157769,86.79,2,PASS
+EQ_01_F08 worst quota (%),86.7877029157769,86.79,2,PASS
+Equity disparity reduction (%),55.598835936512415,55.6,2,PASS
+Equity objective cost (%),0.04929439739274066,0.0493,4,PASS
+Equity vs deterministic gain lower,3036.6800211805,3037,0,PASS
+Equity vs deterministic gain upper,4428.4293723921,4428,0,PASS
+Historical matched test cohort,4273.0,4273,0,PASS
+Historical score reduction (%),73.4603471891727,73.46,2,PASS
+Historical equity gain lower,15100.5953125968,15101,0,PASS
+Historical equity gain upper,17731.9534399616,17732,0,PASS
+Unused capacity upper bound reduction (%),97.64439114193594,97.64,2,PASS
+Historical equity mean distance (km),9.5272873200023,9.527,3,PASS
+AI equity mean distance (km),2.5626890032381,2.563,3,PASS
+National populated ZCTAs,33043.0,33043,0,PASS
